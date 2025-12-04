@@ -67,7 +67,7 @@ const EnterpriseAiSolutions = () => {
       >
         <h1>Enterprise AI Solutions</h1>
         <p>
-          At Infyss, we provide cutting-edge Enterprise AI solutions tailored to empower businesses with intelligence-driven innovation. 
+          At Infyss, We provide cutting-edge Enterprise AI solutions tailored to empower businesses with intelligence-driven innovation. 
           Our expertise lies in leveraging advanced technologies like machine learning, natural language processing, and predictive 
           analytics to transform your business operations, enhance decision-making, and drive growth.
         </p>
